@@ -1,0 +1,10 @@
+aiogram>=3.4,<4
+pydantic>=2.6,<3
+pydantic-settings>=2.3,<3
+SQLAlchemy>=2.0,<3
+aiosqlite>=0.19,<1
+asyncpg>=0.29,<1
+redis>=5.0,<6
+orjson>=3.9,<4
+uvloop>=0.19,<1; platform_system != "Windows"
+python-dotenv>=1.0,<2
